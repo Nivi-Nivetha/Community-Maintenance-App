@@ -1,0 +1,47 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.form-box, .list-box {
+  background: white;
+  padding: 15px;
+  margin: 20px auto;
+  width: 350px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+select, textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+li {
+  background: #eee;
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 5px;
+}

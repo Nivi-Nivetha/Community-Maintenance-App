@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Community Maintenance App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Community Maintenance Solution</h1>
+
+  <div class="form-box">
+    <h2>Raise a Complaint</h2>
+
+    <label>Complaint Type</label>
+    <select id="type">
+      <option>Garbage Issue</option>
+      <option>Pothole</option>
+      <option>Water Problem</option>
+      <option>Street Light Issue</option>
+    </select>
+
+    <label>Description</label>
+    <textarea id="desc" placeholder="Describe the issue..."></textarea>
+
+    <button onclick="addComplaint()">Submit Complaint</button>
+  </div>
+
+  <div class="list-box">
+    <h2>Complaints List</h2>
+    <ul id="complaintList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
